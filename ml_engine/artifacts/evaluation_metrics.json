@@ -1,0 +1,113 @@
+{
+  "selected_model": "Soft Voting Ensemble",
+  "selection_metric": "mean cross-validated PR-AUC on training data",
+  "tuning_summary": {
+    "tuned": false,
+    "baseline_cv_pr_auc": 0.5661803010395149,
+    "tuned_cv_pr_auc": 0.5634327256836574,
+    "best_params": {}
+  },
+  "calibration_summary": {
+    "strategy": "calibrated_sigmoid",
+    "calibration_method": "sigmoid",
+    "uncalibrated_oof_brier": 0.17137836070023746,
+    "calibrated_oof_brier": 0.13310907306883302,
+    "uncalibrated_oof_pr_auc": 0.5619386674995117,
+    "calibrated_oof_pr_auc": 0.5627658765083988
+  },
+  "threshold_tuning": {
+    "threshold": 0.27999999999999997,
+    "beta": 1.0,
+    "oof_fbeta": 0.5492932862190812,
+    "oof_f1": 0.5492932862190812,
+    "oof_precision": 0.517218432873066,
+    "oof_recall": 0.58560934262573
+  },
+  "cross_validation_results": [
+    {
+      "model": "Logistic Regression",
+      "cv_pr_auc_mean": 0.5399981204678035,
+      "cv_pr_auc_std": 0.01295263586983143
+    },
+    {
+      "model": "Support Vector Machine",
+      "cv_pr_auc_mean": 0.5366334477454553,
+      "cv_pr_auc_std": 0.013103839807643179
+    },
+    {
+      "model": "Decision Tree",
+      "cv_pr_auc_mean": 0.3675263423507015,
+      "cv_pr_auc_std": 0.005451001859348155
+    },
+    {
+      "model": "Random Forest",
+      "cv_pr_auc_mean": 0.5623024893042964,
+      "cv_pr_auc_std": 0.006036081040863894
+    },
+    {
+      "model": "HistGradientBoosting",
+      "cv_pr_auc_mean": 0.562119889402212,
+      "cv_pr_auc_std": 0.008015484858548833
+    },
+    {
+      "model": "Soft Voting Ensemble",
+      "cv_pr_auc_mean": 0.5661803010395149,
+      "cv_pr_auc_std": 0.008010281534277722
+    },
+    {
+      "model": "K-Nearest Neighbours",
+      "cv_pr_auc_mean": 0.4743705261487737,
+      "cv_pr_auc_std": 0.0037805848151124936
+    }
+  ],
+  "test_metrics": {
+    "threshold": 0.27999999999999997,
+    "accuracy": 0.7901666666666667,
+    "precision": 0.5230040595399188,
+    "recall": 0.5825169555388093,
+    "f1_score": 0.5511586452762923,
+    "roc_auc": 0.782747689874862,
+    "pr_auc": 0.5623278684095927,
+    "brier_score": 0.1348230500311348,
+    "confusion_matrix": [
+      [
+        3968,
+        705
+      ],
+      [
+        554,
+        773
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.8774878372401592,
+        "recall": 0.8491333190669805,
+        "f1-score": 0.8630777596519847,
+        "support": 4673.0
+      },
+      "1": {
+        "precision": 0.5230040595399188,
+        "recall": 0.5825169555388093,
+        "f1-score": 0.5511586452762923,
+        "support": 1327.0
+      },
+      "accuracy": 0.7901666666666667,
+      "macro avg": {
+        "precision": 0.700245948390039,
+        "recall": 0.715825137302895,
+        "f1-score": 0.7071182024641385,
+        "support": 6000.0
+      },
+      "weighted avg": {
+        "precision": 0.7990878417387894,
+        "recall": 0.7901666666666667,
+        "f1-score": 0.794091648855894,
+        "support": 6000.0
+      }
+    }
+  },
+  "test_size": 0.2,
+  "random_state": 42,
+  "note": "Model selection, calibration, and threshold tuning used training CV only; X_test was evaluated once."
+}

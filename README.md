@@ -1,8 +1,6 @@
 # CreditShield 2.0
 
-A modular, leak-free credit default risk prediction system built on the UCI Default of Credit Card Clients dataset (30,000 records, 23 raw features).
-
-> **Project Status:** Phase 1 (ML Engineering) is complete and verified. Planned next phases: Phase 2 (FastAPI + PostgreSQL backend) and Phase 3 (React + TypeScript dashboard).
+A modular, leak-free Python & scikit-learn credit default risk prediction pipeline built on the UCI Default of Credit Card Clients dataset (30,000 records, 23 raw features), evolving an earlier exploratory notebook (`CreditShield 1.0`) into a testable, production-structured ML package.
 
 ## Project Layout
 
@@ -20,8 +18,8 @@ ml_engine/
     ├── models.py          # 7 candidate Pipelines + training-only RandomizedSearchCV tuning
     ├── calibration.py     # Leak-free OOF Brier comparison (uncalibrated vs. sigmoid)
     ├── evaluation.py      # OOF F-beta threshold tuning + held-out evaluation metrics
-    ├── train.py           # Offline training, calibration, thresholding, and persistence
-    └── predict.py         # Online inference validation and thresholded predictions
+    ├── train.py           # Training, calibration, thresholding, and artifact persistence
+    └── predict.py         # Standalone inference validation and thresholded predictions
 tests/
 ├── test_data_loader.py
 ├── test_features.py
